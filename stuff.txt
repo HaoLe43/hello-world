@@ -1,1 +1,2 @@
 This file was created through the GitHub web interface for Lab 05, Step 3.
+This line was added locally in the cloned repository and committed from the command line.
